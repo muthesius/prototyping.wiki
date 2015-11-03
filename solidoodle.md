@@ -15,7 +15,7 @@ _Basically a pile of junk for experimenting_
 - reads and prints any geometry, no matter how crappy it was built up.
 - accepts STL, OBJ, DAE, AMF formats 
 - feel free to modify the printer to fit your special needs. (and write a documentation about it in our wiki)
-- you don't need to worry about breaking the machine. 
+- you don't need to worry about screwing up a costly high-tech machine. 
 
 **Contras**
 - slow printing with small layers is necessary for highest precision 

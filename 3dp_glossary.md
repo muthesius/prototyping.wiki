@@ -19,13 +19,13 @@ _What do all these words mean?_
 * **Dual Extrusion:** The ability to switch materials/colors on-the-fly during a FDM print.
 
 ####E
-* **Extruder:** This Motor pushes filament into the Hot End, either directly or through a Bowden. Also referred to as _E-Axis_.
+* **Extruder:** A Motor that pushes filament into the Hot End, either directly or through a Bowden. Also referred to as _E-Axis_.
 
 ####F
-* **Filament:**
+* **Filament:** FDM printing 'raw material', can be any thermoplastic. Comes on spools in 1,75mm or 2,85mm diameter. 
 
 ####G
-* **G-Code:**
+* **G-Code:** The machine language that most 3D printers understand. Its a plain text (.txt/.g/.nc/.gcode/...) file that is generated from 3D geometry coordinates and tells the machine where to go and what to do there. Even some people claim they are able to 'read' G-Code.
 * **GRBL:**
 
 ####H

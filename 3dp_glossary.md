@@ -8,7 +8,7 @@ _What do all these words mean?_
 * **Backlash:** Low or unequal tension on belts. Motors go to next position, while the tool head is still on its way in the previous direction. Thus, the geometry will not be precise at all.
 
 ####C
-* **Clog:** Congratulations, your Nozzle is crammed with carbonized plastics and/or foreign particles like dust, etc. Now follow these steps: [Unclogging Instructions](https://github.com/muthesius/prototyping/wiki/3dp_troubleshooting#unclogging) and do this afterwards: [Clogging Prevention](https://github.com/muthesius/prototyping/wiki/3dp_troubleshooting#cloggingprevention)
+* **Clog:** Congratulations, your Nozzle is crammed with carbonized plastics and/or foreign particles like dust, etc. Now follow these steps: [Unclogging Instructions](https://github.com/muthesius/prototyping/wiki/3dp_troubleshooting#unclogging) and consider this: [Clogging Prevention](https://github.com/muthesius/prototyping/wiki/3dp_troubleshooting#cloggingprevention)
 
 ####D
 

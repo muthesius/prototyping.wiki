@@ -23,6 +23,8 @@ _What do all these words mean?_
 * **Extruder:** A Motor that pushes filament into the Hot End, either directly or through a Bowden. Also referred to as _E-Axis_.
 
 ####F
+* **FDM:** Fused Deposition Modeling. A copyrighted name for a procedure to melt and lay material.
+* **FFF:** Fused Filament Fabrication. Same as FDM, but Open Source.
 * **Filament:** FDM printing 'raw material', can be any thermoplastic. Comes on spools in 1,75mm or 2,85mm diameter. 
 
 ####G

@@ -10,7 +10,7 @@
 
 * [Solidoodle2 (heavily modified)](https://github.com/muthesius/prototyping/wiki/doodle "Solidoodle 2")
 
-* [Delta Printer (modded for printing Ceramics)](https://github.com/muthesius/prototyping/wiki/delta "Delta Keramik")
+* [Delta Printer (modded for printing Ceramics)](https://github.com/muthesius/prototyping/wiki/deltaceramic "Delta Keramik")
 
 ####You might also be interested in
 

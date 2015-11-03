@@ -18,5 +18,5 @@ The Delta Printer will be built in a project with the 2nd Semester Industrial De
 **Contras**
 - slow printing with small layers is necessary for highest precision 
 - not even as accurate as _SoliDoodle2_
-- support material will most likely be not possible
+- support material will most likely be impossible
 - it's open source, so you shouldn't blame someone else for your results

@@ -14,6 +14,6 @@ Our prototyping lab runs the following printers:
 
 [FAQ](https://github.com/muthesius/prototyping/wiki/3dpfaq "3D-Printing: Frequently Asked Questions")
 
-[Troubleshooting](https://github.com/muthesius/prototyping/wiki/3dp_trouble "3D-Printing: Troubleshooting")
+[Troubleshooting](https://github.com/muthesius/prototyping/wiki/3dp_troubleshooting "3D-Printing: Troubleshooting")
 
 [Glossary](https://github.com/muthesius/prototyping/wiki/3dp_glossary "3D-Printing: Glossary")

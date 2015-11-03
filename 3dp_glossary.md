@@ -15,8 +15,10 @@ _What do all these words mean?_
 
 ####D
 * **Dual Extrusion:** The ability to switch materials/colors on-the-fly during a FDM print.
+
 ####E
 * **Extruder:** This Motor pushes filament into the Hot End, either directly or through a Bowden. Also referred to as _E-Axis_.
+
 ####F
 
 ####G

@@ -43,7 +43,7 @@ _What do all these words mean?_
 ####M
 
 ####N
-* **Nozzle:** The lowest part of a Hot-End. This is where your molten plastics come out. Usually made of brass and availabe in 0,2 - 1,0mm diameter. For filaments that contain abrasive additives (like glass, wood, carbon fibre, etc.), use a steel nozzle instead.
+* **Nozzle:** The lowest part of a Hot-End. This is where your 3D print comes out. Usually made of brass and availabe in 0,2 - 1,0mm diameter. For filaments that contain abrasive additives (like glass, wood, carbon fibre, etc.), use a steel nozzle instead.
 
 ####O
 * **Open Source:**

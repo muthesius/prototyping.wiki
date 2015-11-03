@@ -14,7 +14,7 @@
 
 ####You might also be interested in
 
-* [FAQ](https://github.com/muthesius/prototyping/wiki/3dpfaq "3D-Printing: Frequently Asked Questions")
+* [FAQ](https://github.com/muthesius/prototyping/wiki/3dp_faq "3D-Printing: Frequently Asked Questions")
 
 * [Troubleshooting](https://github.com/muthesius/prototyping/wiki/3dp_troubleshooting "3D-Printing: Troubleshooting")
 

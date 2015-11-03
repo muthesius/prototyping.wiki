@@ -10,15 +10,11 @@ _Our second-most precise printer. Coming soon._
 
 **Pros**
 - very high resolution
-- large build size
-- unlimited number of parts in one job (as long as it fits into the machine)
 - sanding, glueing and spraycoating is very easy
 - resin is also available in transparent
 
 **Contras**
-- very expensive (1kg resin = 250,00€)
+- expensive (1kg resin = 120,00€)
 - toxic and irritant resin
 - perfect geometry needed
-- STL-format only
 - printing large objects may take up to 48 hours.
-- always uses support material (soft gel, 1kg support = 125 €)

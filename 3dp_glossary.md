@@ -3,6 +3,7 @@ _What do all these words mean?_
 
 ####A
 * **ABS:** A thermoplastic used in FDM printing. It is very tough and resistant to weather, temperature, oils and greases. It tends to warp when cooling down, so a heated bed is recommended. Use proper ventilation when printing ABS.
+* **Arduino:**
 
 ####B
 * **Backlash:** Low or unequal tension on belts. Motors go to next position, while the tool head is still on its way in the previous direction. Thus, the geometry will not be precise at all.
@@ -12,6 +13,7 @@ _What do all these words mean?_
 ####C
 * **Clog:** Congratulations, your Nozzle is crammed with carbonized plastics and/or foreign particles like dust, etc. Now follow [Unclogging Instructions](https://github.com/muthesius/prototyping/wiki/3dp_troubleshooting#unclogging) and consider [Clogging Prevention](https://github.com/muthesius/prototyping/wiki/3dp_troubleshooting#clogging-prevention)
 * **CNC:**
+* **Cura:**
 
 ####D
 * **Dual Extrusion:** The ability to switch materials/colors on-the-fly during a FDM print.
@@ -20,10 +22,14 @@ _What do all these words mean?_
 * **Extruder:** This Motor pushes filament into the Hot End, either directly or through a Bowden. Also referred to as _E-Axis_.
 
 ####F
+* **Filament:**
 
 ####G
+* **G-Code:**
+* **GRBL:**
 
 ####H
+* **Home/Homing:**
 
 ####I
 
@@ -39,18 +45,26 @@ _What do all these words mean?_
 * **Nozzle:** The lowest part of a Hot-End. This is where your molten plastics come out. Usually made of brass and availabe in 0,2 - 1,0mm diameter. For filaments that contain abrasive additives (like glass, wood, carbon fibre, etc.), use a steel nozzle instead.
 
 ####O
+* **Open Source:**
 
 ####P
+* **Pillowing:**
 
 ####Q
+* **Quality:**
 
 ####R
+* **Resin
+* **Resolution:**
 
 ####S
+* **Stepper Motor:**
 
 ####T
+* **Thermistor:**
 
 ####U
+* **Under-extrusion:**
 
 ####V
 

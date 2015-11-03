@@ -1,6 +1,6 @@
 #Ultimaker 2
 
-_Precise and reliable open-source printer._
+_Precise and reliable open-source printer. Coming soon._
 
 **Build Size (XYZ):**
 220mm x 220mm x 250mm

@@ -4,7 +4,7 @@ _What do all these words mean?_
 ####A
 
 ####B
-* Belt: Flexible toothed belts are commonly used to translate the motors rotation into linear motion of the tool head.
+* Belt: Flexible toothed belts are commonly used to translate a motor's rotation into linear motion of the tool head.
 * Backlash: Low or unequal tension on belts. Motors go to next position, while the tool head is still in the previous direction. Thus, the geometry will not be precise at all.
 
 ####C

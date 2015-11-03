@@ -1,4 +1,4 @@
-#About Delta Ceramic Printer
+#Delta Ceramic Printer
 
 The Delta Printer will be built in a project with the 2nd Semester Industrial Design.
 

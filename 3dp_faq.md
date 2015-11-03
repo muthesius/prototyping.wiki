@@ -9,6 +9,8 @@
 
 ####What materials can I use?
 
+####How much will it cost?
+
 ####Is it possible to print metal?
 * Yes, but not with our machines.
 

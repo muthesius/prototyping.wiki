@@ -2,7 +2,7 @@
 _What do all these words mean?_
 
 ####A
-
+* **ABS:** A thermoplastic used in FDM printing. It is very tough and resistant to weather, temperature, oils and greases. Use proper ventilation when printing ABS.
 ####B
 * **Belt:** Flexible toothed belts are commonly used to translate a motor's rotation into linear motion of the tool head.
 * **Backlash:** Low or unequal tension on belts. Motors go to next position, while the tool head is still on its way in the previous direction. Thus, the geometry will not be precise at all.

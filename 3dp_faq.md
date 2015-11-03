@@ -1,5 +1,5 @@
 #3D Printing F.A.Q.
-####Where are the Muthesius printers?
+####Where are the Muthesius 3D printers?
 
 ####I'm interested, can I have a look?
 

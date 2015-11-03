@@ -54,7 +54,7 @@ _What do all these words mean?_
 * **Quality:**
 
 ####R
-* **Resin
+* **Resin:**
 * **Resolution:**
 
 ####S

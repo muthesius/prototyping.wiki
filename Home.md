@@ -5,5 +5,5 @@ We are opening up our findings to share, as we have gained a lot of knowledge th
 There are several sections on different Topics:
 
 * [Laser Cutting](laser)
-* [3D Printing](3dp)
+* [3D Printing](3dprint)
 * [Vinyl Cutter](vc)

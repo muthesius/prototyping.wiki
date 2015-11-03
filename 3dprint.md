@@ -11,5 +11,6 @@ Our prototyping lab runs the following printers:
 [Solidoodle2 (heavily modified)](https://github.com/muthesius/prototyping/wiki/doodle "Solidoodle 2")
 
 [Delta Printer (modded for printing Ceramics)](https://github.com/muthesius/prototyping/wiki/delta "Delta Keramik")
-
+'''
 [FAQ](https://github.com/muthesius/prototyping/wiki/3dpfaq "3D-Printing: Frequently Asked Questions")
+'''

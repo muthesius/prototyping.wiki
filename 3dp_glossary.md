@@ -2,7 +2,7 @@
 _What do all these words mean?_
 
 ####A
-* **ABS:** A thermoplastic used in FDM printing. It is very tough and resistant to weather, temperature, oils and greases. Use proper ventilation when printing ABS.
+* **ABS:** A thermoplastic used in FDM printing. It is very tough and resistant to weather, temperature, oils and greases. It tends to warp when cooling down, so a heated bed is recommended. Use proper ventilation when printing ABS.
 
 ####B
 * **Belt:** Flexible toothed belts are commonly used to translate a motor's rotation into linear motion of the tool head.

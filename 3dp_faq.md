@@ -1,4 +1,13 @@
 #3D Printing F.A.Q.
+####Where are the Muthesius printers?
+
+####I'm interested, can I have a look?
+
+####What do I need for my first 3D print job?
+
+####How do I sign in for my first 3D print job?
+
+####What materials can I use?
 
 ####Is it possible to print metal?
 * Yes, but not with our machines.

@@ -3,7 +3,7 @@ _What do all these words mean?_
 
 ####A
 * **ABS:** A thermoplastic used in FDM printing. It is very tough and resistant to weather, temperature, oils and greases. It tends to warp when cooling down, so a heated bed is recommended. Use proper ventilation when printing ABS.
-* **Arduino:**
+* **Arduino:** A microcontroller capable of many awesome things. One purpose is driving the motors of a 3D printer.
 
 ####B
 * **Backlash:** Low or unequal tension on belts. Motors go to next position, while the tool head is still on its way in the previous direction. Thus, the geometry will not be precise at all.
@@ -19,6 +19,7 @@ _What do all these words mean?_
 * **Dual Extrusion:** The ability to switch materials/colors on-the-fly during a FDM print.
 
 ####E
+* **Endswitch:** Tiny switches at one and of each axis (X,Y,Z) that tell the machine where to stop. In fact, these parts are very similar to the ones under your mouse buttons. See homing. 
 * **Extruder:** A Motor that pushes filament into the Hot End, either directly or through a Bowden. Also referred to as _E-Axis_.
 
 ####F
@@ -29,7 +30,7 @@ _What do all these words mean?_
 * **GRBL:**
 
 ####H
-* **Home/Homing:**
+* **Home/Homing:** Before a print job starts, the machine needs to know where the toolhead is. This is simply done by slowly moving backwards in X and Y direction until an endswitch is hit. This position is then set to 0 or 'home'. For example, if you move the toolhead by hand to the middle of the bed and then start a job _without homing_, it will likely crash into the machine frame because it tries to reach a position that is outside of the build area. 
 
 ####I
 
@@ -78,3 +79,4 @@ _What do all these words mean?_
 
 ####Z
 * **Z-Axis:** The up-down axis of your machine's toolhead or print bed.
+* **Zero:** Home position of the toolhead.

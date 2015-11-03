@@ -11,7 +11,7 @@ _What do all these words mean?_
 * **Belt:** Flexible toothed belts are commonly used to translate a motor's rotation into linear motion of the tool head.
 
 ####C
-* **Clog:** Congratulations, your Nozzle is crammed with carbonized plastics and/or foreign particles like dust, etc. Now follow [Unclogging Instructions](https://github.com/muthesius/prototyping/wiki/3dp_troubleshooting#unclogging) and consider [Clogging Prevention](https://github.com/muthesius/prototyping/wiki/3dp_troubleshooting#clogging-prevention)
+* **Clog:** Congratulations, your nozzle is crammed with carbonized plastics and/or foreign particles like dust, etc. Now follow [unclogging instructions](https://github.com/muthesius/prototyping/wiki/3dp_troubleshooting#unclogging) and consider [clogging prevention](https://github.com/muthesius/prototyping/wiki/3dp_troubleshooting#clogging-prevention)
 * **CNC:**
 * **Cura:**
 

@@ -12,6 +12,8 @@ Our prototyping lab runs the following printers:
 
 [Delta Printer (modded for printing Ceramics)](https://github.com/muthesius/prototyping/wiki/delta "Delta Keramik")
 
+You might also be interested in
+
 [FAQ](https://github.com/muthesius/prototyping/wiki/3dpfaq "3D-Printing: Frequently Asked Questions")
 
 [Troubleshooting](https://github.com/muthesius/prototyping/wiki/3dp_troubleshooting "3D-Printing: Troubleshooting")

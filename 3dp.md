@@ -2,15 +2,11 @@
 
 Our prototyping lab runs the following printers:
 
-[Objet 30 pro](https://github.com/muthesius/prototyping/wiki/objet30pro "Objet 30 pro")
-
-[Form 1+](https://github.com/muthesius/prototyping/wiki/form1plus "Form 1+")
-
-[Ultimaker2](https://github.com/muthesius/prototyping/wiki/um2 "Ultimaker 2")
-
-[Solidoodle2 (heavily modified)](https://github.com/muthesius/prototyping/wiki/doodle "Solidoodle 2")
-
-[Delta Printer (modded for printing Ceramics)](https://github.com/muthesius/prototyping/wiki/delta "Delta Keramik")
+*[Objet 30 pro](https://github.com/muthesius/prototyping/wiki/objet30pro "Objet 30 pro")
+*[Form 1+](https://github.com/muthesius/prototyping/wiki/form1plus "Form 1+")
+*[Ultimaker2](https://github.com/muthesius/prototyping/wiki/um2 "Ultimaker 2")
+*[Solidoodle2 (heavily modified)](https://github.com/muthesius/prototyping/wiki/doodle "Solidoodle 2")
+*[Delta Printer (modded for printing Ceramics)](https://github.com/muthesius/prototyping/wiki/delta "Delta Keramik")
 
 
 

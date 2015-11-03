@@ -6,9 +6,9 @@
 
 * [Form 1+](https://github.com/muthesius/prototyping/wiki/form1plus "Form 1+")
 
-* [Ultimaker2](https://github.com/muthesius/prototyping/wiki/um2 "Ultimaker 2")
+* [Ultimaker2](https://github.com/muthesius/prototyping/wiki/ultimaker2 "Ultimaker 2")
 
-* [Solidoodle2 (heavily modified)](https://github.com/muthesius/prototyping/wiki/doodle "Solidoodle 2")
+* [Solidoodle2 (heavily modified)](https://github.com/muthesius/prototyping/wiki/solidoodle "Solidoodle 2")
 
 * [Delta Printer (modded for printing Ceramics)](https://github.com/muthesius/prototyping/wiki/deltaceramic "Delta Keramik")
 

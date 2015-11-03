@@ -5,16 +5,17 @@ _What do all these words mean?_
 * **ABS:** A thermoplastic used in FDM printing. It is very tough and resistant to weather, temperature, oils and greases. It tends to warp when cooling down, so a heated bed is recommended. Use proper ventilation when printing ABS.
 
 ####B
-* **Belt:** Flexible toothed belts are commonly used to translate a motor's rotation into linear motion of the tool head.
 * **Backlash:** Low or unequal tension on belts. Motors go to next position, while the tool head is still on its way in the previous direction. Thus, the geometry will not be precise at all.
-
+* **Bed (Print Bed):** The surface on which the first layer of molten plastics will be put on.
+* **Belt:** Flexible toothed belts are commonly used to translate a motor's rotation into linear motion of the tool head.
 ####C
 * **Clog:** Congratulations, your Nozzle is crammed with carbonized plastics and/or foreign particles like dust, etc. Now follow [Unclogging Instructions](https://github.com/muthesius/prototyping/wiki/3dp_troubleshooting#unclogging) and consider [Clogging Prevention](https://github.com/muthesius/prototyping/wiki/3dp_troubleshooting#clogging-prevention)
+* **CNC:**
 
 ####D
-
+* **Dual Extrusion:** The ability to switch materials/colors on-the-fly during a FDM print.
 ####E
-
+* **Extruder:** This Motor pushes filament into the Hot End, either directly or through a Bowden. Also referred to as _E-Axis_.
 ####F
 
 ####G

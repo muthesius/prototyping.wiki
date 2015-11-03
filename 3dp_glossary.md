@@ -32,6 +32,7 @@ _What do all these words mean?_
 ####M
 
 ####N
+* **Nozzle:** The lowest part of a Hot-End. This is where your molten plastics come out. Usually made of brass and availabe in 0,2 - 1,0mm diameter. For filaments that contain abrasive additives (like glass, wood, carbon fibre, etc.), use a steel nozzle instead.
 
 ####O
 
@@ -52,7 +53,10 @@ _What do all these words mean?_
 ####W
 
 ####X
+* **X-Axis:** The left-right axis of your machine's toolhead.
 
 ####Y
+* **Y-Axis:** The forward-back axis of your machine's toolhead.
 
 ####Z
+* **Z-Axis:** The up-down axis of your machine's toolhead or print bed.

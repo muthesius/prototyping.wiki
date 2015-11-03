@@ -25,7 +25,7 @@ _What do all these words mean?_
 * **Filament:** FDM printing 'raw material', can be any thermoplastic. Comes on spools in 1,75mm or 2,85mm diameter. 
 
 ####G
-* **G-Code:** The machine language that most 3D printers understand. Its a plain text (.txt/.g/.nc/.gcode/...) file that is generated from 3D geometry coordinates and tells the machine where to go and what to do there. Even some people claim they are able to 'read' G-Code.
+* **G-Code:** The machine language that most 3D printers understand. Its a plain text (.txt/.g/.nc/.gcode/...) file that is generated from 3D geometry coordinates and tells the machine where to go and what to do there. Also, some humans claim they are able to 'read' G-Code.
 * **GRBL:**
 
 ####H

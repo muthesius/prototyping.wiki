@@ -1,5 +1,22 @@
 #Delta Ceramic Printer
 
+_Very large printer for ceramic structures. Coming soon._
+
 The Delta Printer will be built in a project with the 2nd Semester Industrial Design.
 
-It will be capable of producing fine clay structures. More info coming soon!
+**Build Size (XYZ):**
+320mm x 320mm x 550mm
+
+**Minimum Layer height:**
+0,2mm
+
+**Pros**
+- large build size
+- reads and prints any geometry, no matter how crappy it was built up.
+- accepts STL, OBJ, DAE, AMF formats 
+
+**Contras**
+- slow printing with small layers is necessary for highest precision 
+- not even as accurate as _SoliDoodle2_
+- support material will most likely be not possible
+- it's open source, so you shouldn't blame someone else for your results

@@ -22,3 +22,5 @@ _Our largest printer._
 - STL-format only
 - printing large objects may take up to 48 hours.
 - always uses support material (soft gel, 1kg support = 125 €)
+
+[back to 3D printers](3dprint)

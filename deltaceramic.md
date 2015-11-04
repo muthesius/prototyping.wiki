@@ -5,10 +5,10 @@ _Very large printer for ceramic structures. Coming soon._
 The Delta Printer will be built in a project with the 2nd Semester Industrial Design.
 
 **Build Size (XYZ):**
-320mm x 320mm x 550mm
+???mm x ???mm x ???mm
 
 **Minimum Layer height:**
-0,2mm
+???mm
 
 **Pros**
 - large build size

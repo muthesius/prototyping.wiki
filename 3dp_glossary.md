@@ -66,7 +66,7 @@ _What do all these words mean?_
 * **Stepper Motor:**
 
 ####T
-* **Thermistor:**
+* **Thermistor:** A temperature sensor which is located in the hot end to control the print temperature. There's another thermistor under the heated print bed.
 
 ####U
 * **Under-extrusion:** Less filament than expected is pushed through the nozzle. This can have various reasons.

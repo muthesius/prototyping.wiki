@@ -10,8 +10,10 @@ There are several sections on different Topics:
 * [3D Scanning](3dscan)
 * [Vinyl Cutter](vcut)
 ####Hardware
-*
+* 
+
 ####Software
 * 
+
 ####Other
 * [News](news)

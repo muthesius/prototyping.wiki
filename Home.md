@@ -18,12 +18,12 @@ There are several sections on different Topics:
 * [Raspberry Pi](raspi)
 
 ####Software
-* [Cura (slicer)](cura)
-* [Universal GCode Sender (serial controller)](ugs)
-* [vvvv (multipurpose toolkit)](vvvv)
-* [Inkscape (2D/vector)](inkscape)
-* [Blender (3D/rendering/animation)](blender)
-* [SolidWorks (3D/construction/assembly)](solid)
+* [Vector Graphics](s_vector)
+* [3D Animation / Rendering](s_render)
+* [3D Construction](s_construction)
+* [Slicers](s_slicer)
+* [Programming](s_programming)
+* [Serial Control](s_serial)
 
 ####Projects
 * 

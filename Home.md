@@ -14,7 +14,12 @@ There are several sections on different Topics:
 * [Vinyl Cutter](vcut)
 
 ####Hardware
-* 
+* [Arduino Uno](arduino)
 
 ####Software
-* 
+* [Cura (slicer)](cura)
+* [Universal GCode Sender (serial controller)](ugs)
+* [vvvv (multipurpose toolkit)](vvvv)
+* [Inkscape (2D/vector)](inkscape)
+* [Blender (3D/rendering/animation)](blender)
+* [SolidWorks (3D/construction/assembly)](solid)

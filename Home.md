@@ -15,6 +15,7 @@ There are several sections on different Topics:
 
 ####Hardware
 * [Arduino Uno](arduino)
+* [Raspberry Pi](raspi)
 
 ####Software
 * [Cura (slicer)](cura)

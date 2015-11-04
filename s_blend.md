@@ -5,6 +5,7 @@ Blender is a professional free and open-source 3D computer graphics software pro
 
 ####Learning
 [BlenderDiplom Channel](https://www.youtube.com/channel/UCDr2wre7DtbJg8IxJNJkhmw)
+
 [CG Geek Tutorials](https://www.youtube.com/playlist?list=PLrjIgEdKLivjz6DvsBeALC0NUQ2Mf2ro_)
 
 ####Website

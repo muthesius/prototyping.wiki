@@ -19,3 +19,5 @@ _Our second-most precise printer._
 - perfect geometry needed
 - printing large objects may take up to 48 hours
 - model must be cleaned in a chemical bath after printing
+
+[back to 3D printers](3dprint)

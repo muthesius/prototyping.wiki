@@ -17,4 +17,5 @@ _Our laser cutting and engraving machine_
 - engraving takes some time
 - grayscale engraving is not possible
 
+***
 [back to lasers](laser)

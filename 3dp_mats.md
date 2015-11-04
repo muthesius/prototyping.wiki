@@ -10,7 +10,7 @@ _This is what we usually have in stock_
 * PLA laywood
 * PLA laybrick
 * ABS white
-* PDE white flexible 
+* TPC Arnitel Eco white 
 * Nylon Taulman 610
 
 ####For high-end Machines

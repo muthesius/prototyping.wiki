@@ -1,6 +1,6 @@
 #Form 1+
 
-_Our second-most precise printer. Coming soon._
+_Our second-most precise printer._
 
 **Build Size (XYZ):**
 140mm x 140mm x 150mm

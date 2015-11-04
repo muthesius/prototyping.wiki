@@ -15,7 +15,7 @@
 * You take a deep breath, double-check your geometry and put it in a mail. Add your adress and an emergency phone number and send it with best regards to _prototyping (at) muthesius.de_. We will send you an appointment offer.
 
 ####What materials can I use?
-Everything that is not toxic, irritant or dangerous in any other way. For example, it's not a good idea to put a mirror face-up under the laser... 
+* Everything that is not toxic, irritant or dangerous in any other way. For example, it's not a good idea to put a mirror face-up under the laser... Or, if you have a piece of plastic, but don't know what kind it is - forget it.
 
 ####How much will it cost?
 * Using the laser for projects is free. However, you must bring your own material. And bring more than you need, for testing your data and material settings.

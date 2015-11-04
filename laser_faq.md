@@ -29,3 +29,5 @@
 
 ####I am standing at the closed door and it seems to be some conference in there. Can I disturb the meeting and knock the door?
 * Consider ringing the bell to your left. If this doesn't help, try gentle knocking.
+
+[back to lasers](laser)

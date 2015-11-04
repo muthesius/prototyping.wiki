@@ -2,20 +2,22 @@
 
 ####Our prototyping lab runs the following printers:
 
-* [Objet 30 pro](https://github.com/muthesius/prototyping/wiki/objet30pro "Objet 30 pro")
+* [Objet 30 pro](objet30pro "Objet 30 pro")
 
-* [Form 1+](https://github.com/muthesius/prototyping/wiki/form1plus "Form 1+")
+* [Form 1+](form1plus "Form 1+")
 
-* [Ultimaker2](https://github.com/muthesius/prototyping/wiki/ultimaker2 "Ultimaker 2")
+* [Ultimaker2](ultimaker2 "Ultimaker 2")
 
-* [Solidoodle2 (heavily modified)](https://github.com/muthesius/prototyping/wiki/solidoodle "Solidoodle 2")
+* [Solidoodle2 (heavily modified)](solidoodle "Solidoodle 2")
 
-* [Delta Printer (modded for printing Ceramics)](https://github.com/muthesius/prototyping/wiki/deltaceramic "Delta Keramik")
+* [Delta Printer (modded for printing Ceramics)](deltaceramic "Delta Keramik")
 
 ####You might also be interested in
 
-* [FAQ](https://github.com/muthesius/prototyping/wiki/3dp_faq "3D-Printing: Frequently Asked Questions")
+* [FAQ](3dp_faq "3D-Printing: Frequently Asked Questions")
 
-* [Troubleshooting](https://github.com/muthesius/prototyping/wiki/3dp_troubleshooting "3D-Printing: Troubleshooting")
+* [Printing Materials](3dp_mats "3D-Printing: Materials")
 
-* [Glossary](https://github.com/muthesius/prototyping/wiki/3dp_glossary "3D-Printing: Glossary")
+* [Troubleshooting](3dp_troubleshooting "3D-Printing: Troubleshooting")
+
+* [Glossary](3dp_glossary "3D-Printing: Glossary")

@@ -1,0 +1,24 @@
+#Laser Cutting/Engraving F.A.Q.
+####Where is the Muthesius laser?
+* Our Lab is in the workshops tower at Muthesius Kunsthochschule, floor 1, left to the metal workshop.
+
+####I'm interested, can I have a look?
+* Sure. You are likely to meet us from 10h to 14h, from wednesday to friday.
+
+####What is engraving?
+* 
+
+####What do I need for my first lasercutting job?
+* 2D Geometry in a digital format. We can't print your ideas directly out of your brain. This is what CAD is for. Most people use Illustrator v8 format for laser data creation and transfer. You should, too.
+
+####How do I sign in for my first lasercutting job?
+* You take a deep breath, double-check your geometry and put it in a mail. Add your adress and an emergency phone number and send it with best regards to _prototyping (at) muthesius.de_. We will send you an appointment offer.
+
+####What materials can I use?
+Everything that is not toxic, irritant or dangerous in any other way. For example, it's not a good idea to put a mirror face-up under the laser... 
+
+####How much will it cost?
+* Using the laser for projects is free. However, you must bring your own material. And bring more than you need, for testing your data and material settings.
+
+####How long will it take?
+* In general, cutting is faster than engraving and cutting thinner material is faster than the thick stuff. You should at least plan one hour for a normal job. As you are dealing with flammable/hazardous materials, you must never leave the machine when it's running.

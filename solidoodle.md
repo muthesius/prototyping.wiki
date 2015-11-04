@@ -22,3 +22,5 @@ _Basically a pile of junk for experimenting_
 - not as accurate as _Ultimaker2_
 - support material needs to be broken off the part after printing
 - it's open source, so you shouldn't blame someone else for your results
+
+[back to 3D printers](3dprint)

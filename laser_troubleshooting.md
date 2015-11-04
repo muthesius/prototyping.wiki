@@ -1,1 +1,2 @@
+***
 [back to lasers](laser)

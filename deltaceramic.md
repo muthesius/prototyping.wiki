@@ -1,6 +1,6 @@
 #Delta Ceramic Printer
 
-_Very large printer for ceramic structures. Coming soon._
+_Large printer for ceramic structures. Coming soon._
 
 The Delta Printer will be built in a project with the 2nd Semester Industrial Design.
 

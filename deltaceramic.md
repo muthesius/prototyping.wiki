@@ -20,3 +20,5 @@ The Delta Printer will be built in a project with the 2nd Semester Industrial De
 - not as accurate as _SoliDoodle2_
 - support material will most likely be impossible
 - it's open source, so you shouldn't blame someone else for your results
+
+[back to 3D printers](3dprint)

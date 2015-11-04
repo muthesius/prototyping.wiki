@@ -1,6 +1,6 @@
 #News and Announcements
 **4. Nov. 2015**
-* The Form 1+ has just arrived!
+* The Form 1+ (stereolithographic 3D printer) has just arrived!
 * A new watercooling unit for the laser will be delivered to us, probably next week. Until then, we can't do any laser jobs, sorry!
 
 **1. Nov. 2015** 

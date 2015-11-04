@@ -20,7 +20,7 @@
 * Not with our machines. Maybe in the future.
 
 ####How does the printer know what to do with my geometry?
-* It's magic called G-Code. For more information, see [Slicing](3dp)
+* It's magic called G-Code. For more information, see [Slicing](3dp_troubleshooting#s)
 
 ####I am standing at the closed door and it seems to be some conference in there. Can I disturb the meeting and knock the door?
 * Consider ringing the bell to your left. If this doesn't help, try gentle knocking.

@@ -6,6 +6,6 @@ There are several sections on different Topics:
 
 * [Laser Cutting](laser)
 * [3D Printing](3dprint)
-* [Vinyl Cutter](vcut)
 * [3D Scanning](3dscan)
+* [Vinyl Cutter](vcut)
 * [News](news)

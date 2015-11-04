@@ -4,7 +4,7 @@
 
 
 ####Learning
-
+[BlenderDiplom Channel](https://www.youtube.com/channel/UCDr2wre7DtbJg8IxJNJkhmw)
 
 ####Website
 [blender.org](http://blender.org "Blender")

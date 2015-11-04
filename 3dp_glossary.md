@@ -58,11 +58,12 @@ _What do all these words mean?_
 * **Quality:**
 
 ####R
-* **Resin:**
-* **Resolution:**
+* **Resin:** Synthetic resins that harden under UV or laser radiation are used in high-quality 3D printing. Toxic, don't swallow! Expensive, don't waste!
+* **Resolution:** Determines the quality of a print. In FDM processes, there are two values: _layer height_ and _nozzle size_. In high-end printers, resolution is often measured in _dpi(x,y)_ and _dpi(z)_
 
 ####S
 * **Slicing:**Process of dividing a 3D model into a stack of 2D Layers. Very similar to bread slices.
+* **Stereolithography:**
 * **Stepper Motor:**
 
 ####T

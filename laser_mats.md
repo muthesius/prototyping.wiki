@@ -25,7 +25,7 @@
 * Dynamite
 
 ####These Materials simply can not be cut:
-* Stone
-* Glass
-* Metal
+* Stone (can be engraved)
+* Glass (can be engraved)
+* Metal (can be laser-etched)
 * Silicon Wafers

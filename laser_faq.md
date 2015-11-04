@@ -6,7 +6,7 @@
 * Sure. You are likely to meet us from 10h to 14h, from wednesday to friday.
 
 ####What is laser engraving?
-* The process of scanning the inside areas of vector shapes or scanning an entire pixel image. So, if you want to burn the material inside a shape rather than just cut along its path, engraving is your option.
+* The process of scanning the inside areas of vector shapes or scanning an entire pixel image. So, if you want to burn the material inside a shape rather than just cut along its contour, engraving is your option.
 
 ####What do I need for my first lasercutting job?
 * 2D Geometry in a digital format. We can't print your ideas directly out of your brain. This is what CAD is for. Most people use Illustrator v8 format for laser data creation and transfer. You should, too.

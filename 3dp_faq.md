@@ -9,7 +9,7 @@ Sure. You are likely to meet us from 10h to 14h, from wednesday to friday.
 Geometry in a digital Format. We can't print your ideas directly out of your brain. This is what CAD is for.
 
 ####How do I sign in for my first 3D print job?
-You take a deep breath, double-check your geometry and put it in a mail. Add your adress and an emergency phone number and send it with best regards to _prototyping(at)muthesius.de_.
+You take a deep breath, double-check your geometry and put it in a mail. Add your adress and an emergency phone number and send it with best regards to _prototyping (at) muthesius.de_. We will send you a cost preview.
 
 ####What materials can I use?
 

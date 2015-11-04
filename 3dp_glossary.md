@@ -20,7 +20,7 @@ _What do all these words mean?_
 
 ####E
 * **Endswitch:** Tiny switches at one and of each axis (X,Y,Z) that tell the machine where to stop. In fact, these parts are very similar to the ones under your mouse buttons. See homing. 
-* **Extruder:** A Motor that pushes filament into the Hot End, either directly or through a Bowden. Also referred to as _E-Axis_.
+* **Extruder:** A motor that pushes filament into the Hot End, either directly or through a Bowden. Also referred to as _E-Axis_.
 
 ####F
 * **FDM:** Fused Deposition Modeling. A copyrighted name for an additive manufacturing procedure to melt and lay material.

@@ -5,7 +5,7 @@ _Our laser cutting and engraving machine_
 **Build Size (XYZ):**
 850mm x 550mm x 400mm
 
-**Maximum material height:**
+**Maximum cutting height:**
 6,0mm
 
 **Pros**

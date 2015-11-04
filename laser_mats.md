@@ -3,7 +3,7 @@
 ####These Materials can be cut:
 * Wood
 * Plywood
-* MDF (and other Fibreboards)
+* MDF (and other fibre boards)
 * Paper
 * Cardboard
 * Acrylic Sheet

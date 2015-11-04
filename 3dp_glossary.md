@@ -16,7 +16,7 @@ _What do all these words mean?_
 * **Cura:** An Open Source slicing tool developed by Ultimaker. _Very handy._
 
 ####D
-* **Dual Extrusion:** The ability to switch materials/colors on-the-fly during a FDM print.
+* **Dual Extrusion:** The ability to switch materials/colors on-the-fly during a FDM print. Obviously, you need a second extruder for that.
 
 ####E
 * **Endswitch:** Tiny switches at one and of each axis (X,Y,Z) that tell the machine where to stop. In fact, these parts are very similar to the ones under your mouse buttons. See homing. 

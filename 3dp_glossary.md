@@ -33,6 +33,7 @@ _What do all these words mean?_
 
 ####H
 * **Home/Homing:** Before a print job starts, the machine needs to know where the toolhead is. This is simply done by slowly moving backwards in X and Y direction until an endswitch is hit. This position is then set to 0 or 'home'. For example, if you move the toolhead by hand to the middle of the bed and then start a job _without homing_, it will likely crash into the machine frame because it tries to reach a position that is outside of the build area. 
+* **Hot End:** The assembly that moves around in your printer and drops all that molten gunk. Consists of Nozzle, Heater Block, Heater Cardridge, Thermistor, Heatsink and (in some cases) a Bowden coupler. 
 
 ####I
 

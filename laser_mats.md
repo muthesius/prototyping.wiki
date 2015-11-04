@@ -7,6 +7,7 @@
 * Paper
 * Cardboard
 * Acrylic Sheet
+* Foam Rubber
 * Felt
 * Leather
 * Cotton

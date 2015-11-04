@@ -61,6 +61,7 @@ _What do all these words mean?_
 * **Resolution:**
 
 ####S
+* **Slicing:**Process of dividing a 3D model into a stack of 2D Layers. Very similar to bread slices.
 * **Stepper Motor:**
 
 ####T

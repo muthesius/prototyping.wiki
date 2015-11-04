@@ -14,6 +14,7 @@ The Delta Printer will be built in a project with the 2nd Semester Industrial De
 - large build size
 
 **Contras**
-- 
+- ?
 
+***
 [back to 3D printers](3dprint)

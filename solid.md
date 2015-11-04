@@ -6,4 +6,4 @@
 
 
 ####Website
-[solidworks.com](solidworks.com "SolidWorks")
+[solidworks.com](http://solidworks.com "SolidWorks")

@@ -6,11 +6,11 @@
 
 * [Form 1+](form1plus "Form 1+")
 
-* [Ultimaker2](ultimaker2 "Ultimaker 2")
+* [Ultimaker2 (coming soon)](ultimaker2 "Ultimaker 2")
 
 * [Solidoodle2 (heavily modified)](solidoodle "Solidoodle 2")
 
-* [Delta Printer (modded for printing Ceramics)](deltaceramic "Delta Keramik")
+* [Delta Printer (for printing ceramics, coming soon)](deltaceramic "Delta Ceramic")
 
 ####You might also be interested in
 

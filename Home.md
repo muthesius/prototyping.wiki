@@ -7,6 +7,4 @@ There are several sections on different Topics:
 * [Laser Cutting](laser)
 * [3D Printing](3dprint)
 * [Vinyl Cutter](vc)
-
-
 * [News](news)

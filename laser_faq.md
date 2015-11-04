@@ -10,7 +10,7 @@
 * The laser focus (highest concentration of energy) is made for material thickness from 0,2mm to 6mm.
 
 ####What do I need for my first lasercutting job?
-* 2D Geometry in a digital format. We can't print your ideas directly out of your brain. This is what CAD is for. Most people use Illustrator v8 format for laser data creation and transfer. You should, too.
+* Your material and some 2D Geometry in a digital format. We can't laser your ideas directly out of your brain. This is what CAD is for. Most people use Illustrator v8 format for laser data creation and transfer. You should, too.
 
 ####How do I sign in for my first lasercutting job?
 * You take a deep breath, double-check your geometry and put it in a mail. Add your adress and an emergency phone number and send it with best regards to _prototyping (at) muthesius.de_. We will send you an appointment offer.

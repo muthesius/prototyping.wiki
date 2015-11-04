@@ -23,12 +23,12 @@ _What do all these words mean?_
 * **Extruder:** A motor that pushes filament into the Hot End, either directly or through a Bowden. Also referred to as _E-Axis_.
 
 ####F
-* **FDM:** Fused Deposition Modeling. A copyrighted name for an additive manufacturing procedure to melt and lay material.
-* **FFF:** Fused Filament Fabrication. Same as FDM, but Open Source.
+* **FDM:** _Fused Deposition Modeling_. A copyrighted name for an additive manufacturing procedure to melt and lay material.
+* **FFF:** _Fused Filament Fabrication_. Same as FDM, but Open Source.
 * **Filament:** FDM printing 'raw material', can be any thermoplastic. Comes on spools in 1,75mm or 2,85mm diameter. 
 
 ####G
-* **G-Code:** The machine language that most 3D printers understand. Its a plain text (.txt/.g/.nc/.gcode/...) file that is generated from 3D geometry coordinates and tells the machine where to go and what to do there. Also, some humans claim they are able to 'read' G-Code.
+* **G-Code:** The machine language that most 3D printers understand. Its a plain text (.txt/.nc/.gcode) file that is generated from 3D geometry coordinates and tells the machine where to go and what to do there. Also, some humans claim they are able to 'read' G-Code.
 * **GRBL:**
 
 ####H
@@ -49,17 +49,17 @@ _What do all these words mean?_
 * **Nozzle:** The lowest part of a Hot-End. This is where your 3D print comes out. Usually made of brass and available in 0,2 - 1,0mm diameter. For filaments that contain abrasive additives (like glass, wood, carbon fibre, etc.), use a steel nozzle instead.
 
 ####O
-* **Open Source:**
+* **Open Source:** The best way to share knowledge.
 
 ####P
-* **Pillowing:**
+* **Pillowing:** A FDM surface defect that appears if the fill amount and/or the top thickness is too low.
 
 ####Q
 * **Quality:** See **Resolution**, it determindes the quality of a 3D print.
 
 ####R
 * **Resin:** Synthetic resins that harden under UV or laser radiation are used in high-quality 3D printing. Toxic, don't swallow! Expensive, don't waste!
-* **Resolution:** Determines the quality of a print. In FDM processes, there are two values, _layer height_ and _nozzle size_: Lower values mean higher Quality. In high-end printers, resolution is often measured in _dpi(x,y)_ and _dpi(z)_: Higher values mean higher Quality.
+* **Resolution:** Determines the quality of a print. In FDM processes, there are two values, _layer height_ and _nozzle size_: Lower values mean higher quality. In high-end printers, resolution is often measured in _dpi(x,y)_ and _dpi(z)_: Higher values mean higher quality.
 
 ####S
 * **Slicing:**Process of dividing a 3D model into a stack of 2D Layers. Very similar to bread slices.

@@ -8,6 +8,8 @@
 
 * [FAQ](https://github.com/muthesius/prototyping/wiki/laser_faq "Laser: Frequently Asked Questions")
 
+* [Free Job Slots](https://calendar.google.com/calendar/embed?src=fojor1kc0q72g4m7cm8pog9fso@group.calendar.google.com&ctz=Europe/Berlin "Laser: Free Job Slots")
+
 * [Materials](https://github.com/muthesius/prototyping/wiki/laser_mats "Laser: Available Materials")
 
 * [Troubleshooting](https://github.com/muthesius/prototyping/wiki/laser_troubleshooting "Laser: Troubleshooting")

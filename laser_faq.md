@@ -1,6 +1,6 @@
 #Laser Cutting/Engraving F.A.Q.
 ####Where is the Muthesius laser?
-* Our Lab is in the workshops tower at Muthesius Kunsthochschule, floor 1, left to the metal workshop.
+* Our lab is in the workshops tower at Muthesius Kunsthochschule, floor 1, left to the metal workshop.
 
 ####I'm interested, can I have a look?
 * Sure. You are likely to meet us from 10h to 14h, from wednesday to friday.

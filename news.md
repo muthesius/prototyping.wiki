@@ -1,6 +1,6 @@
 #News and Announcements
 **4. Nov. 2015**
-* A new watercooling unit for the laser will be delivered to us, probably next week.
+* A new watercooling unit for the laser will be delivered to us, probably next week. Until then, we can't do any laser jobs, sorry!
 
 **1. Nov. 2015** 
 * We are restructuring the prototyping lab, as we will soon add more printers. We will change the room layout, add more worktables and make some FDM printers and vinyl cutter openly available in the common interface design workspace.

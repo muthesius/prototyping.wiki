@@ -5,3 +5,6 @@
 
 **1. Nov. 2015** 
 * We are restructuring the prototyping lab, as we will soon add more printers. We will change the room layout, add more worktables and make some FDM printers and vinyl cutter openly available in the common interface design workspace.
+
+***
+[back to start](home)

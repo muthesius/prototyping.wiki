@@ -19,7 +19,7 @@ _What do all these words mean?_
 * **Dual Extrusion:** The ability to switch materials/colors on-the-fly during a FDM print. Obviously, you need a second extruder for that.
 
 ####E
-* **Endswitch:** Tiny switches at one and of each axis (X,Y,Z) that tell the machine where to stop. In fact, these parts are very similar to the ones under your mouse buttons. See homing. 
+* **Endswitch:** Tiny switches at one end of each axis (X,Y,Z) that tell the machine where to stop. In fact, these parts are very similar to the ones under your mouse buttons. See homing. 
 * **Extruder:** A motor that pushes filament into the Hot End, either directly or through a Bowden. Also referred to as _E-Axis_.
 
 ####F

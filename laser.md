@@ -18,4 +18,4 @@
 
 * [Glossary](laser_glossary "Laser: Glossary")
 
-*_Due to limited capacity, we can only offer laser cutting from wednesday-friday. Sorry!_
+*_Due to limited capacity, we can only offer laser cutting from tuesday-thursday. Sorry!_

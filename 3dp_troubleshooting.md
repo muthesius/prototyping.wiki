@@ -5,6 +5,8 @@ _First, try to find your error here:_
 * [Doodle: Things not to do](http://wiki.solidoodle.com/things-not-to-do) 
 * [Doodle: Troubleshooting](http://wiki.solidoodle.com/troubleshooting)
 
+***
+
 _Below are some approaches to specific problems_
 
 ####Unclogging

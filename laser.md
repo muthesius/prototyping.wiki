@@ -8,6 +8,8 @@
 
 * [FAQ](https://github.com/muthesius/prototyping/wiki/laser_faq "Laser: Frequently Asked Questions")
 
+* [Materials](https://github.com/muthesius/prototyping/wiki/laser_mats "Laser: Available Materials")
+
 * [Troubleshooting](https://github.com/muthesius/prototyping/wiki/laser_troubleshooting "Laser: Troubleshooting")
 
 * [Glossary](https://github.com/muthesius/prototyping/wiki/laser_glossary "Laser: Glossary")

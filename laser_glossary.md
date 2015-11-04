@@ -78,4 +78,5 @@ _What do all these words mean?_
 * **Z-Axis:** The up-down axis of your machine's toolhead or print bed.
 * **Zero:** Home position of the toolhead.
 
+***
 [back to lasers](laser)

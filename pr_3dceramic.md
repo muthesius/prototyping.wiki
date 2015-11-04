@@ -1,6 +1,6 @@
 #Building a 3D ceramic printer
-_the 2nd semester of industrial design will build a 3d printer that can print ceramic objects_
-_curated by Prof. Dr. Bettina Möllring and Babette Wiezorek, who developed the ceramic method_
+_The 2nd semester of industrial design will build a 3d printer that can print ceramic objects._  
+_Curated by Prof. Dr. Bettina Möllring and Babette Wiezorek, developer of the ceramic method._
 
 ***
 [back to start](home)

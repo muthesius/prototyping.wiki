@@ -17,4 +17,5 @@ _Our second-most precise printer._
 - expensive (1kg resin = 120,00€)
 - toxic and irritant resin
 - perfect geometry needed
-- printing large objects may take up to 48 hours.
+- printing large objects may take up to 48 hours
+- model must be cleaned in a chemical bath after printing

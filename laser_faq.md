@@ -7,7 +7,7 @@
 
 ####What size can my material have?
 * The laser's work area is 850x550mm, so your piece should not exceed these limits.
-* The laser focus (highest concentration of energy) is made for material thickness from 0,2mm to 6mm.
+* The laser focus is made for material thickness from 0,2mm to 6mm.
 
 ####What do I need for my first lasercutting job?
 * Your material and some 2D Geometry in a digital format. We can't laser your ideas directly out of your brain. This is what CAD is for. Most people use Illustrator v8 format for laser data creation and transfer. You should, too.

@@ -25,7 +25,7 @@
 * Using the laser for projects is free. However, you must bring your own material. And bring more than you need, for testing your data and material settings.
 
 ####How long will it take?
-* In general, cutting is faster than engraving and cutting thinner material is faster than the thick stuff. You should at least plan one hour for a normal job. As you are dealing with flammable/hazardous materials, you must never leave the machine when it's running.
+* In general, cutting is faster than engraving and cutting thinner material is faster than the thick stuff. You should at least plan one hour for a normal job. You are dealing with flammable/hazardous materials, so you must never leave the machine when it's running.
 
 ####I am standing at the closed door and it seems to be some conference in there. Can I disturb the meeting and knock the door?
 * Consider ringing the bell to your left. If this doesn't help, try gentle knocking.

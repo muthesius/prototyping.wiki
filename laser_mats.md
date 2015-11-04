@@ -1,0 +1,30 @@
+#Laser Materials
+
+####These Materials can be cut:
+* Wood
+* Plywood
+* MDF (and other Fibreboards)
+* Paper
+* Cardboard
+* Acrylic Sheet
+* Felt
+* Leather
+* Cotton
+* Cork
+
+####These Materials can be cut, but should not be used:
+* Polystyrole
+* Linoleum
+* Silicone
+* Your skin
+
+####These Materials are toxic, poisonous, explosive, etching or cause other long-term health defects:
+* PVC
+* Neoprene
+* Dynamite
+
+####These Materials simply can not be cut:
+* Stone
+* Glass
+* Metal
+* Silicon Wafers

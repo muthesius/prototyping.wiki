@@ -26,4 +26,4 @@ There are several sections on different Topics:
 * [Serial Control](s_serial)
 
 ####Projects
-* 
+* [Building a 3D ceramic printer](pr_3dceramic)

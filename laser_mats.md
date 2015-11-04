@@ -18,6 +18,7 @@
 * Linoleum
 * Silicone
 * Your skin
+* Food
 
 ####These Materials are toxic, poisonous, explosive, etching or cause other long-term health defects:
 * PVC

@@ -13,7 +13,7 @@ _What do all these words mean?_
 ####C
 * **Clog:** Congratulations, your nozzle is crammed with carbonized plastics and/or foreign particles like dust, etc. Now follow [unclogging instructions](https://github.com/muthesius/prototyping/wiki/3dp_troubleshooting#unclogging) and consider [clogging prevention](https://github.com/muthesius/prototyping/wiki/3dp_troubleshooting#clogging-prevention)
 * **CNC:** Computer Numerical Control. The computer controls the machine. You control the computer.
-* **Cura:** An Open Source slicing tool developed by Ultimaker. _Very handy._
+* **Cura:** An Open Source 3d printer controller developed by Ultimaker. Slices 3D models and writes/sends a G-Code file._Very handy._
 
 ####D
 * **Dual Extrusion:** The ability to switch materials/colors on-the-fly during a FDM print. Obviously, you need a second extruder for that.

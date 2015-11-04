@@ -14,3 +14,4 @@ _These settings have been tested and should work well. Never trust the settings!
 
 
 ***
+[back to lasers](laser)

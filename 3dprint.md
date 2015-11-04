@@ -1,4 +1,4 @@
-#About 3D Printing
+#3D Printing
 
 ####Our prototyping lab runs the following printers:
 

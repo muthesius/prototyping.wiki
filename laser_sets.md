@@ -11,3 +11,6 @@ _These settings have been tested and should work well. Never trust the settings!
 #####4mm Acrylic Sheet
 * **cutting** speed:  mm/s, power:  %, corner power: mm/s
 * **engrave** speed:  mm/s, power:  %, scan gap    : mm  
+
+
+***

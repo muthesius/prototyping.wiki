@@ -1,4 +1,4 @@
-#About Laser Cutting/Engraving
+#Laser Cutting/Engraving
 
 ####Our prototyping lab runs the following lasers:
 

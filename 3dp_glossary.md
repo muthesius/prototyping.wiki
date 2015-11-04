@@ -29,7 +29,7 @@ _What do all these words mean?_
 
 ####G
 * **G-Code:** The machine language that most 3D printers understand. Its a plain text (.txt/.nc/.gcode) file that is generated from 3D geometry coordinates and tells the machine where to go and what to do there. Also, some humans claim they are able to 'read' G-Code.
-* **GRBL:**
+* **GRBL:** A high performance, low cost motion control for CNC milling. It will run on Arduino as long as it sports an Atmega 328. 
 
 ####H
 * **Home/Homing:** Before a print job starts, the machine needs to know where the toolhead is. This is simply done by slowly moving backwards in X and Y direction until an endswitch is hit. This position is then set to 0 or 'home'. For example, if you move the toolhead by hand to the middle of the bed and then start a job _without homing_, it will likely crash into the machine frame because it tries to reach a position that is outside of the build area. 

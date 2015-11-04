@@ -14,7 +14,7 @@
 ####What materials can I use?
 
 ####How much will it cost?
-* This depends on the volume of your model and the printer you want to use. A large model can take 48 hours and more (quite large is 1L = 100x100x100mm).
+* This depends on the volume of your model and the printer you want to use. 1000g of the Objet resin, for example, cost 250€, while 1000g of PLA filament cost about 25€.
 
 ####Is it possible to print metal?
 * Not with our machines. Maybe in the future.

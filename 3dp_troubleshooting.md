@@ -1,5 +1,12 @@
 #3D Printing: Troubleshooting
 
+_First, try to find your error here:_
+[Ultimaker: Troubleshooting](http://support.3dverkstan.se/article/23-a-visual-ultimaker-troubleshooting-guide)
+[Doodle: Things not to do](http://wiki.solidoodle.com/things-not-to-do) 
+[Doodle: Troubleshooting](http://wiki.solidoodle.com/troubleshooting)
+
+_Here is a collection of methods to get stuff going_
+
 ####Unclogging
 _Here are some very useful tips for cleaning a clogged nozzle_
 * [Bukobot](http://bukobot.com/nozzle-cleaning)

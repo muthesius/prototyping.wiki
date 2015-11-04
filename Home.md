@@ -4,8 +4,14 @@ We are opening up our findings to share, as we have gained a lot of knowledge th
 
 There are several sections on different Topics:
 
+####Machines
 * [Laser Cutting](laser)
 * [3D Printing](3dprint)
 * [3D Scanning](3dscan)
 * [Vinyl Cutter](vcut)
+####Hardware
+*
+####Software
+* 
+####Other
 * [News](news)

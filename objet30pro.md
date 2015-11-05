@@ -1,6 +1,6 @@
 #Objet30 pro
 
-_Our largest printer._
+_Our largest high-end printer._
 
 **Build Size (XYZ):**
 290mm x 190mm x 150mm

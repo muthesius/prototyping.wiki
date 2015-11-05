@@ -20,7 +20,7 @@ _What do all these words mean?_
 
 
 ####F
-
+* **Focus:** Small area of highest concentration of laser energy. This has to be set according to your material height, or else the cut will be unprecise or even fail.
 
 ####G
 * **G-Code:** The machine language that most 3D printers understand. Its a plain text (.txt/.g/.nc/.gcode/...) file that is generated from 3D geometry coordinates and tells the machine where to go and what to do there. Also, some humans claim they are able to 'read' G-Code.

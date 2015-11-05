@@ -14,7 +14,7 @@
 * Cork
 
 ####These Materials can be cut, but should not be used:
-* Polystyrole
+* Polystyrole ("Bastlerglas")
 * Linoleum
 * Silicone
 * Rubber

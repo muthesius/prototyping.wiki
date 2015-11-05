@@ -10,13 +10,13 @@ _What do all these words mean?_
 * **Belt:** Flexible toothed belts are commonly used to translate a motor's rotation into linear motion of the tool head.
 
 ####C
-* **CNC:**
+* **CNC:** Computer Numerical Control. The computer controls the machine. You control the computer.
 
 ####D
 
 
 ####E
-* **Endswitch:** Tiny switches at one and of each axis (X,Y,Z) that tell the machine where to stop. In fact, these parts are very similar to the ones under your mouse buttons. See homing. 
+* **Endswitch:** Tiny switches at one end of each axis (X,Y,Z) that tell the machine where to stop. In fact, these parts are very similar to the ones under your mouse buttons. See homing. 
 
 
 ####F
@@ -24,7 +24,7 @@ _What do all these words mean?_
 
 ####G
 * **G-Code:** The machine language that most 3D printers understand. Its a plain text (.txt/.g/.nc/.gcode/...) file that is generated from 3D geometry coordinates and tells the machine where to go and what to do there. Also, some humans claim they are able to 'read' G-Code.
-* **GRBL:**
+* **GRBL:** A high performance, low cost motion control for CNC milling. This translates the G-Code commands into pulses for the motors, heaters and/or lasers. It will run on Arduino (Atmega 328). 
 
 ####H
 * **Home/Homing:** Before a print job starts, the machine needs to know where the toolhead is. This is simply done by slowly moving backwards in X and Y direction until an endswitch is hit. This position is then set to 0 or 'home'. For example, if you move the toolhead by hand to the middle of the bed and then start a job _without homing_, it will likely crash into the machine frame because it tries to reach a position that is outside of the build area. 

@@ -25,5 +25,5 @@ _Precise and reliable open-source printer. Coming soon._
 - it's open source, so you shouldn't blame someone else for your results
 
 ***
-[Ultimaker2 Documentation](doc_um2)
+[Ultimaker2 Documentation](doc_um2)  
 [back to 3D printers](3dprint)

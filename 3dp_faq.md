@@ -12,6 +12,7 @@
 * You take a deep breath, double-check your geometry and put it in a mail. Add your adress and an emergency phone number and send it with best regards to _prototyping (at) muthesius.de_. We will send you a cost preview.
 
 ####What materials can I use?
+* You can choose from a range of sustainable organic PLA to highly unhealthy artificial acrylic polymers.
 
 ####How much will it cost?
 * This depends on the volume of your model and the printer you want to use. 1000g of the Objet resin, for example, cost 250€, while 1000g of PLA filament cost about 25€.

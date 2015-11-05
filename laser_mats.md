@@ -17,6 +17,7 @@
 * Polystyrole
 * Linoleum
 * Silicone
+* Rubber
 * Your skin
 * Food
 

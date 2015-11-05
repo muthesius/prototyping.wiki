@@ -22,6 +22,7 @@
 
 ####These Materials are toxic, poisonous, explosive, etching or cause other long-term health defects:
 * PVC
+* ABS
 * Neoprene
 * Dynamite
 

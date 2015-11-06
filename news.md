@@ -1,4 +1,7 @@
 #News and Announcements
+**5. Nov. 2015**
+* The new water cooling unit for our laser cutter has just arrived!
+
 **4. Nov. 2015**
 * The Form 1+ (stereolithographic 3D printer) has just arrived!
 * A new watercooling unit for the laser will be delivered to us, probably next week. Until then, the only way to keep the laser cool is: not using it. Sorry.

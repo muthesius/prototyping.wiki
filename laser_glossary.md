@@ -10,7 +10,7 @@ _What do all these words mean?_
 * **Belt:** Flexible toothed belts are commonly used to translate a motor's rotation into linear motion of the tool head.
 
 ####C
-* **Cut:** One of the two main features of the laser is to move along a path and completely burn away the material under it. You can also use the "Cut" mode for quick markings on the materials rather than slowly engraving them.
+* **Cut:** One of the two main features of the laser is to move along a path and completely burn away the material under it. You can also use the "Cut" mode for quick markings on the material rather than slowly engraving them.
 * **CNC:** Computer Numerical Control. The computer controls the machine. You control the computer.
 
 ####D

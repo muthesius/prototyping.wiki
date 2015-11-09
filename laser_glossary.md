@@ -13,6 +13,7 @@ _What do all these words mean?_
 ####C
 * **Cut:** One of the two main features of the laser is to move along a path and completely burn away the material under it. You can also use the "Cut" mode for quick markings on the material rather than slowly engraving them.
 * **CNC:** Computer Numerical Control. The computer controls the machine. You control the computer.
+* **Corner Power:** When cutting a sharp corner, the laser has to slow down and change direction. To avoid the stronger burning in these places, you can set "Corner Power" lower than "Power" as compensation.
 
 ####D
 
@@ -49,6 +50,7 @@ _What do all these words mean?_
 * **Open Source:**
 
 ####P
+* **Power:** The amount of laser energy that is released. In the LaserCut software, this is from 0-100%, but setting it lower than 10% will not produce a laser beam!
 
 
 ####Q

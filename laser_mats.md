@@ -1,4 +1,5 @@
 #Laser Materials
+_cutting dangerous materials can harm you and will definitely ban you from the laser_
 
 ####These Materials can be cut:
 * Wood

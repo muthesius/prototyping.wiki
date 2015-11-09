@@ -20,4 +20,6 @@ _Our second-most precise printer._
 - printing large objects may take up to 48 hours
 - model must be cleaned in a chemical bath after printing
 
+***
+[Form1 Documentation](doc_form1)  
 [back to 3D printers](3dprint)

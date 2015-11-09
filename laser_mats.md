@@ -22,7 +22,7 @@ _cutting dangerous materials can harm you and will definitely ban you from the l
 * Your skin
 * Food
 
-####These Materials are toxic, poisonous, explosive, etching or cause other long-term health defects:
+####These Materials are toxic, poisonous, explosive, etching or cause other long-term health injuries:
 * PVC
 * ABS
 * Neoprene

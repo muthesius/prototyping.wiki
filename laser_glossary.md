@@ -10,6 +10,7 @@ _What do all these words mean?_
 * **Belt:** Flexible toothed belts are commonly used to translate a motor's rotation into linear motion of the tool head.
 
 ####C
+* **Cut:** One of the two main features of the laser is to move along a path and completely burn away the material under it. You can also use the "Cut" mode for quick markings on the materials rather than slowly engraving them.
 * **CNC:** Computer Numerical Control. The computer controls the machine. You control the computer.
 
 ####D
@@ -17,6 +18,7 @@ _What do all these words mean?_
 
 ####E
 * **Endswitch:** Tiny switches at one end of each axis (X,Y,Z) that tell the machine where to stop. In fact, these parts are very similar to the ones under your mouse buttons. See homing. 
+* **Engraving:** The process of scanning across a vector shape (or an image) and burn the insides of this shape. The engraving depth depends on the [material](laser_mats), the speed and the laser power.
 
 
 ####F
@@ -49,14 +51,16 @@ _What do all these words mean?_
 
 
 ####Q
-* **Quality:**
+* **Quality:** When engraving, the "scan gap" value in the LaserCut software determines the quality. When cutting, there are many more factors. In most cases, however, cutting slower will help.
 
 ####R
 
 * **Resolution:**
 
 ####S
-* **Stepper Motor:**
+* **Scan Gap:** Distance between two scan lines in the engraving process. 0.05mm is high resolution.
+* **Scanning:** When the toolhead (or laser) moves back and forth over a shape, its a scan.
+* **Stepper Motor:** High-precision motors that move the toolhead or the work area. 
 
 ####T
 

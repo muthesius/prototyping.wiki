@@ -30,7 +30,7 @@
 * Consider ringing the bell to your left. If this doesn't help, try gentle knocking.
 
 ####Where can I find the Frequently Asked Questions?
-This is the most _frequently not-asked question_. You know the Answer now.
+* This is the most _frequently not-asked question_. You know the Answer now.
 
 ***
 [back to 3D printers](3dprint)

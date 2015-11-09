@@ -3,7 +3,7 @@
 * Our lab is in the workshops tower at Muthesius Kunsthochschule, floor 1, left to the metal workshop.
 
 ####I'm interested, can I have a look?
-* Sure. You are likely to meet us from 10h to 14h, from wednesday to friday.
+* Sure. You are likely to meet us during [Opening Times](open).
 
 ####What size can my material have?
 * The laser's work area is 850x550mm, so your piece should not exceed these limits.
@@ -29,6 +29,9 @@
 
 ####I am standing at the closed door and it seems to be some conference in there. Can I disturb the meeting and knock the door?
 * Consider ringing the bell to your left. If this doesn't help, try gentle knocking.
+
+####Where can I find the Frequently Asked Questions?
+* This is the most _frequently not-asked question_. Tell people about your discovery!
 
 ***
 [back to lasers](laser)

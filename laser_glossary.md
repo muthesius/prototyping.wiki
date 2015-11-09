@@ -60,7 +60,7 @@ _What do all these words mean?_
 
 ####S
 * **Scan Gap:** Distance between two scan lines in the engraving process. 0.05mm is high resolution.
-* **Scanning:** When the toolhead (or laser) moves back and forth over a shape, its a scan.
+* **Scanning:** When the toolhead (or laser) moves back and forth over a shape, its called a scan.
 * **Stepper Motor:** High-precision motors that move the toolhead or the work area. 
 
 ####T

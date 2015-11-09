@@ -22,17 +22,23 @@ _cutting dangerous materials can harm you and will definitely ban you from the l
 * Your skin
 * Food
 
-####These Materials are toxic, poisonous, explosive, etching or cause other long-term health injuries:
-* PVC
-* ABS
-* Neoprene
-* Dynamite
-
 ####These Materials simply can not be cut:
 * Stone (can be engraved)
 * Glass (can be engraved)
 * Metal (can be laser-etched)
 * Silicon Wafers
+
+####These Materials are toxic, explosive, etching, catch fire or cause other long-term health injuries:
+* PVC
+* ABS
+* HDPE
+* Polystyrene Foam
+* Polypropylene Foam
+* Neoprene
+* Dynamite
+* Fiberglass
+* Coated Carbon Fiber
+
 
 ***
 [back to lasers](laser)

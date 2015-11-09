@@ -3,7 +3,7 @@
 * Our lab is in the workshops tower at Muthesius Kunsthochschule, floor 1, left to the metal workshop.
 
 ####I'm interested, can I have a look?
-* Sure. You are likely to meet us during [Opening Times](open).
+* Sure. You are likely to meet us during our [opening times](open)
 
 ####What size can my material have?
 * The laser's work area is 850x550mm, so your piece should not exceed these limits.

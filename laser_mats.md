@@ -29,9 +29,11 @@ _cutting dangerous materials can harm you and will definitely ban you from the l
 * Silicon Wafers
 
 ####These materials are toxic, explosive, etching, catch fire or cause other long-term health injuries:
-* PVC
+
+* Chlorinated Plastics (PVC, vinyl, artificial leather, Sintra, Kydex)
 * ABS
 * HDPE
+* Polycarbonate/Lexan 
 * Polystyrene Foam
 * Polypropylene Foam
 * Neoprene

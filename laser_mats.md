@@ -15,7 +15,7 @@ _cutting dangerous materials can harm you and will definitely ban you from the l
 * Cork
 
 ####These materials can be cut, but should not be used:
-* Polystyrole ("Bastlerglas")
+* Polystyrene sheets <2mm ("Bastlerglas")
 * Linoleum
 * Silicone
 * Rubber

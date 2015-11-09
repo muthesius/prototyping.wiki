@@ -15,7 +15,7 @@
 * Depends on the printer, but the longest side of your part should be smaller than 300mm. See [printers](3dprint)
 
 ####What materials can I use?
-* You can choose from a range of sustainable organic PLA to highly unhealthy artificial acrylic polymers.
+* You can choose from a range of sustainable organic PLA to not-so-healthy artificial acrylic photopolymers. See [materials](3dp_mats)
 
 ####How much will it cost?
 * This depends on the volume of your model and the printer you want to use. 1000g of the Objet resin, for example, cost 250€, while 1000g of PLA filament cost about 25€.

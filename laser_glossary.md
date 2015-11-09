@@ -3,6 +3,7 @@ _What do all these words mean?_
 
 ####A
 * **ABS:** A thermoplastic. It is very tough and resistant to weather, temperature, oils and greases. And it's toxic when laser-cut.
+* **Air Filter:** This is a part of the fume extraction system of the laser. It filters unhealthy particles out of the breathing air and must always be ON when the laser is running.
 
 ####B
 * **Backlash:** Low or unequal tension on belts. Motors go to next position, while the tool head is still on its way in the previous direction. Thus, the geometry will not be precise at all.

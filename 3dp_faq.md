@@ -12,7 +12,7 @@
 * Take a deep breath, double-check your geometry and put it in a mail. Add your adress and an emergency phone number and send it with best regards to _prototyping (at) muthesius.de_. We will send you a cost preview.
 
 ####What size can my 3D print have?
-* Depends on the printer, but the longest side of your part should not be more than 300mm. See [printers](3dprint)
+* Depends on the printer, but the longest side of your part should be smaller than 300mm. See [printers](3dprint)
 
 ####What materials can I use?
 * You can choose from a range of sustainable organic PLA to highly unhealthy artificial acrylic polymers.

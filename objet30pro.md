@@ -23,4 +23,6 @@ _Our largest high-end printer._
 - printing large objects may take up to 48 hours.
 - always uses support material (soft gel, 1kg support = 125 €)
 
+***
+[Objet Documentation](doc_o30)  
 [back to 3D printers](3dprint)

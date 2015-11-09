@@ -3,7 +3,7 @@
 * Our Lab is in the workshops tower at Muthesius Kunsthochschule, floor 1, left to the metal workshop.
 
 ####I'm interested, can I have a look?
-* Sure. You are likely to meet us from 10h to 14h, from wednesday to friday.
+* Sure. You are likely to meet us during our [opening times](open)
 
 ####What do I need for my first 3D print job?
 * Geometry in a digital format. We can't print your ideas directly out of your brain. This is what CAD is for.

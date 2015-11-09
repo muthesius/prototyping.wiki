@@ -1,5 +1,11 @@
 #Laser Cutting: Troubleshooting
 
+####I try to import my Illustrator file into the LaserCut software, but nothing happens.
+* Save your file as Illustrator 8.0 and come back.
+
+####I try to import my **Illustrator 8.0** file into the LaserCut software, but get "wrong version" error.
+* Congratulations, this is the typical behavior of the standard procedure. You may continue.
+
 ####I want to upload my geometry to the laser, but it will send an "Soft-Dog" error and fail.
 * Try again. Just try again until it works. We don't know the reason for this behavior.
 

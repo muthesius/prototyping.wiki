@@ -33,6 +33,7 @@ _cutting dangerous materials can harm you and will definitely ban you from the l
 * Chlorinated Plastics (PVC, vinyl, artificial leather, Sintra, Kydex)
 * ABS
 * HDPE
+* Galvanized Metal 
 * Polycarbonate/Lexan 
 * Polystyrene Foam
 * Polypropylene Foam

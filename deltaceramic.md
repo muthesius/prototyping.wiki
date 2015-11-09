@@ -2,7 +2,7 @@
 
 _Large printer for ceramic structures. Coming soon._
 
-The Delta Printer will be built in a project with the 2nd Semester Industrial Design.
+The Delta Printer will be built in a project with the 2nd Semester of Industrial Design.
 
 **Build Size (XYZ):**
 ???mm x ???mm x ???mm

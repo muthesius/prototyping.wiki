@@ -6,7 +6,7 @@
 * Sure. You are likely to meet us during our [opening times](open)
 
 ####What do I need for my first 3D print job?
-* Geometry in a digital format. We can't print your ideas directly out of your brain. This is what CAD is for. Most people hand in their data in a format called .STL
+* Geometry in a digital format. We can't print your ideas directly out of your brain. This is what CAD is for. Most people transfer their data in a format called .STL
 
 ####How do I sign in for my first 3D print job?
 * You take a deep breath, double-check your geometry and put it in a mail. Add your adress and an emergency phone number and send it with best regards to _prototyping (at) muthesius.de_. We will send you a cost preview.

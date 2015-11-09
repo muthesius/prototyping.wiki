@@ -6,6 +6,8 @@ There are several sections on different Topics:
 
 ####Must Read!
 * [News](news)
+* [Opening Times](open)
+* [FAQs](faqs)
 
 ####Machines
 * [Laser Cutting](laser)

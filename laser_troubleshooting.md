@@ -15,7 +15,7 @@
 * Before a move is made, the machine checks if the new position is inside the workspace limits. If any of the targets is outside, the machine will send an error istead of trying and stupidly crashing into it's frame. Clever, huh? Please check your file for geometry that is not inside the laser's boundaries.
 
 ####I put a piece of unknown plastic under the laser and now it starts to discolour and smell horribly!!!
-* Hit the "Stop" or "Emergency Stop" button, open all windows, leave cover shut and fume extraction running for at least 5 min. Then, open cover (try no to breathe in) and remove material, mark it as "NOT FOR LASER" and take it out of our lab. Ask the responsibles whether you may use the laser again or not.
+* Hit the "Stop" or "Emergency Stop" button, open all windows, leave cover shut and fume extraction running for at least 5 min. Then, open cover (try no to breathe in) and remove material, mark it as "NOT FOR LASER" and take it out of our lab. Ask the responsibles whether or not you may use the laser again.
 
 ####The laser moves and burns, but the cutting result seems blurred and it won't cut through the material
 * You _did set the laser focus_ according to your material thickness, didn't you?

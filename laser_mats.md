@@ -1,7 +1,7 @@
 #Laser Materials
 _cutting dangerous materials can harm you and will definitely ban you from the laser_
 
-####These Materials can be cut:
+####These materials can be cut:
 * Wood
 * Plywood
 * MDF (and other fibre boards)
@@ -14,7 +14,7 @@ _cutting dangerous materials can harm you and will definitely ban you from the l
 * Cotton
 * Cork
 
-####These Materials can be cut, but should not be used:
+####These materials can be cut, but should not be used:
 * Polystyrole ("Bastlerglas")
 * Linoleum
 * Silicone
@@ -22,13 +22,13 @@ _cutting dangerous materials can harm you and will definitely ban you from the l
 * Your skin
 * Food
 
-####These Materials simply can not be cut:
+####These materials simply can not be cut:
 * Stone (can be engraved)
 * Glass (can be engraved)
 * Metal (can be laser-etched)
 * Silicon Wafers
 
-####These Materials are toxic, explosive, etching, catch fire or cause other long-term health injuries:
+####These materials are toxic, explosive, etching, catch fire or cause other long-term health injuries:
 * PVC
 * ABS
 * HDPE

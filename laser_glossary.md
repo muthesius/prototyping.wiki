@@ -16,7 +16,7 @@ _What do all these words mean?_
 * **Corner Power:** When cutting a sharp corner, the laser has to slow down and change direction. To avoid the stronger burning in these places, you can set "Corner Power" lower than "Power" as compensation.
 
 ####D
-
+* **Datum:** Same as "[Homing](#h)"
 
 ####E
 * **Endswitch:** Tiny switches at one end of each axis (X,Y,Z) that tell the machine where to stop. In fact, these parts are very similar to the ones under your mouse buttons. See homing. 

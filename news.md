@@ -1,6 +1,6 @@
 #News and Announcements
 **5. Nov. 2015**
-* The new water cooling unit for our laser cutter has just arrived!
+* The new water cooling unit for our laser cutter has just arrived! Laser is operational again.
 
 **4. Nov. 2015**
 * The Form 1+ (stereolithographic 3D printer) has just arrived!

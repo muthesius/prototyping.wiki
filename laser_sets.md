@@ -4,6 +4,7 @@ _These settings have been tested and should work well. Never trust the settings!
 _In general, lower speed and higher power result in a deeper (darker) cut._
 
 ##BRM CO2-Laser
+Your material thickness:  
 [0,5mm](laser_sets#0,5mm) | 
 [1mm](laser_sets#1mm) | 
 [1,5mm](laser_sets#1,5mm) | 

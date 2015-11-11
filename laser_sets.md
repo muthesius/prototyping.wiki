@@ -30,10 +30,10 @@ Your material thickness:
 ####1,5mm
 
 ***
-####2mm
+####2,5mm
 
 ***
-####2,5mm
+####2mm
 
 #####2mm Cardboard
 | Mode | Speed | Power | CP / SG | Passes |

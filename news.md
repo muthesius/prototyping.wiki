@@ -1,4 +1,7 @@
 #News and Announcements
+**10. Nov. 2015**
+* The new Ultimaker2 has just arrived! Melt plastics like a BOSS!
+
 **5. Nov. 2015**
 * The new water cooling unit for our laser cutter has just arrived! Laser is operational again.
 

@@ -1,5 +1,5 @@
 #FAQs
-_you got a frequently asked question?_
+_Hey, you got a question? There's a 93% chance that it has been asked frequently before..._
 
 [FAQ: 3D printing](3dp_faq)  
 [FAQ: 3D Scanning](scan_faq)  

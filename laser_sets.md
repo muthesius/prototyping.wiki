@@ -4,9 +4,24 @@ _These settings have been tested and should work well. Never trust the settings!
 _In general, lower speed and higher power result in a deeper (darker) cut._
 
 ##BRM CO2-Laser
-***
 
 ####1mm
+***
+
+####2mm
+***
+
+####3mm
+***
+
+####4mm
+***
+
+####5mm
+***
+
+####6mm
+***
 
 #####3mm Acrylic Sheet
 | Mode | Speed | Power | CP / SG | Passes |

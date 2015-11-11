@@ -5,11 +5,11 @@ _In general, lower speed and higher power result in a deeper (darker) cut._
 
 ##BRM CO2-Laser
 Your material thickness:  
-[0,5mm](laser_sets#0,5mm) | 
+[0,5mm](laser_sets#05mm) | 
 [1mm](laser_sets#1mm) | 
-[1,5mm](laser_sets#1,5mm) | 
+[1,5mm](laser_sets#15mm) | 
 [2mm](laser_sets#2mm) | 
-[2,5mm](laser_sets#2,5mm) | 
+[2,5mm](laser_sets#25mm) | 
 [3mm](laser_sets#3mm) | 
 [4mm](laser_sets#4mm) | 
 [5mm](laser_sets#5mm) | 
@@ -27,8 +27,13 @@ Your material thickness:
 | Engrave | 600 mm/s | 80 % | 0,075 mm | 1 |
 
 ***
+####1,5mm
+
+***
 ####2mm
 
+***
+####2,5mm
 
 #####2mm Cardboard
 | Mode | Speed | Power | CP / SG | Passes |

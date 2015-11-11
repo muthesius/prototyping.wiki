@@ -9,7 +9,7 @@ Please make an appointment or find me in my office.
 | -------  | --------- | -------- |
 | 10 - 14h | 10 - 14h  | 13 - 16h |
 
-*) This schedule is _NOT_ constant but varies depending how busy the lab is (increasing business towards end of semester). It's a rule of thumb. If you need something done on a specific date, please make an appointment.
+*) Schedule is _NOT_ constant but varies depending how busy the lab is (increasing business towards end of semester). It's just a rule of thumb. If you need something done _on point_, please make an ap_point_ment.
 
 #### Nils (3D Scan)
 Please contact [Nils via Incom](https://mkh.incom.org/profil/3870)

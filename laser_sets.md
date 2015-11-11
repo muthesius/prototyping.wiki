@@ -9,21 +9,18 @@ _In general, lower speed and higher power result in a deeper (darker) cut._
 | Mode | Speed | Power | CP / SG | Passes |
 | ---- | ----- | ----- | ------- | ------ |
 | Cut | 35 mm/s | 45 % | 40 % | 1 |
-| ---- | ----- | ----- | ------- | ------ |
 | Engrave | 600 mm/s | 60 % | 0,075 mm | 1 |
 
 #####4mm Acrylic Sheet
 | Mode | Speed | Power | CP / SG | Passes |
 | ---- | ----- | ----- | ------- | ------ |
 | Cut | 25 mm/s | 50 % | 45 % | 1 |
-| ---- | ----- | ----- | ------- | ------ |
 | Engrave | 600 mm/s | 70 % | 0,075 mm | 1 |
 
 #####5mm Acrylic Sheet
 | Mode | Speed | Power | CP / SG | Passes |
 | ---- | ----- | ----- | ------- | ------ |
 | Cut | 20 mm/s | 60 % | 55 % | 1 |
-| ---- | ----- | ----- | ------- | ------ |
 | Engrave | 600 mm/s | 80 % | 0,075 mm | 1 |
 
 

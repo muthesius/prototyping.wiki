@@ -1,7 +1,7 @@
 #Material Settings
 
 _These settings have been tested and should work well. Never trust the settings!_  
-_In general, lower speed and higher power result in a deeper cut._
+_In general, lower speed and higher power result in a deeper (darker) cut._
 
 ####BRM CO2-Laser
 

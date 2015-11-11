@@ -6,6 +6,11 @@ _In general, lower speed and higher power result in a deeper (darker) cut._
 ##BRM CO2-Laser
 
 ####1mm
+#####1mm Plywood (Flugzeugsperrholz)
+| Mode | Speed | Power | CP / SG | Passes |
+| ---- | ----- | ----- | ------- | ------ |
+| Cut | 20 mm/s | 60 % | 55 % | 1 |
+| Engrave | 600 mm/s | 80 % | 0,075 mm | 1 |
 ***
 
 ####2mm
@@ -28,44 +33,15 @@ _In general, lower speed and higher power result in a deeper (darker) cut._
 ***
 
 ####5mm
-***
-
-####6mm
-***
-
-
-
-
-
 #####5mm Acrylic Sheet
 | Mode | Speed | Power | CP / SG | Passes |
 | ---- | ----- | ----- | ------- | ------ |
 | Cut | 20 mm/s | 75 % | 70 % | 1 |
 | Engrave | 600 mm/s | 80 % | 0,075 mm | 1 |
+***
 
-#####1mm Plywood (Flugzeugsperrholz)
-| Mode | Speed | Power | CP / SG | Passes |
-| ---- | ----- | ----- | ------- | ------ |
-| Cut | 20 mm/s | 60 % | 55 % | 1 |
-| Engrave | 600 mm/s | 80 % | 0,075 mm | 1 |
-
-#####5mm Acrylic Sheet
-| Mode | Speed | Power | CP / SG | Passes |
-| ---- | ----- | ----- | ------- | ------ |
-| Cut | 20 mm/s | 60 % | 55 % | 1 |
-| Engrave | 600 mm/s | 80 % | 0,075 mm | 1 |
-
-#####5mm Acrylic Sheet
-| Mode | Speed | Power | CP / SG | Passes |
-| ---- | ----- | ----- | ------- | ------ |
-| Cut | 20 mm/s | 60 % | 55 % | 1 |
-| Engrave | 600 mm/s | 80 % | 0,075 mm | 1 |
-
-#####5mm Acrylic Sheet
-| Mode | Speed | Power | CP / SG | Passes |
-| ---- | ----- | ----- | ------- | ------ |
-| Cut | 20 mm/s | 60 % | 55 % | 1 |
-| Engrave | 600 mm/s | 80 % | 0,075 mm | 1 |
+####6mm
+***
 
 
 ***

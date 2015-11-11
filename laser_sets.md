@@ -15,6 +15,9 @@ Your material thickness:
 [5mm](laser_sets#5mm) | 
 [6mm](laser_sets#6mm)
 
+####0,5mm
+
+***
 ####1mm
 
 #####1mm Plywood (Flugzeugsperrholz)

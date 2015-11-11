@@ -16,6 +16,13 @@ _In general, lower speed and higher power result in a deeper (darker) cut._
 ***
 ####2mm
 
+
+#####2mm Cardboard
+| Mode | Speed | Power | CP / SG | Passes |
+| ---- | ----- | ----- | ------- | ------ |
+| Cut | 30 mm/s | 40 % | 38 % | 1 |
+| Engrave | 600 mm/s | 30 % | 0,075 mm | 1 |
+
 #####2mm Plywood (Flugzeugsperrholz)
 | Mode | Speed | Power | CP / SG | Passes |
 | ---- | ----- | ----- | ------- | ------ |

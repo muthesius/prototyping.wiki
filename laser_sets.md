@@ -11,11 +11,16 @@ _In general, lower speed and higher power result in a deeper (darker) cut._
 | ---- | ----- | ----- | ------- | ------ |
 | Cut | 20 mm/s | 60 % | 55 % | 1 |
 | Engrave | 600 mm/s | 80 % | 0,075 mm | 1 |
-***
 
+***
 ####2mm
-***
+#####1mm Plywood (Flugzeugsperrholz)
+| Mode | Speed | Power | CP / SG | Passes |
+| ---- | ----- | ----- | ------- | ------ |
+| Cut | 20 mm/s | 60 % | 55 % | 1 |
+| Engrave | 600 mm/s | 80 % | 0,075 mm | 1 |
 
+***
 ####3mm
 #####3mm Acrylic Sheet
 | Mode | Speed | Power | CP / SG | Passes |

@@ -6,7 +6,7 @@
 
 * [Form 1+](form1plus "Form 1+")
 
-* [Ultimaker2 (coming soon)](ultimaker2 "Ultimaker 2")
+* [Ultimaker2](ultimaker2 "Ultimaker 2")
 
 * [Solidoodle2 (heavily modified)](solidoodle "Solidoodle 2")
 

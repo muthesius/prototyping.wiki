@@ -8,7 +8,7 @@
 ####I try to import my _Illustrator 8.0_ file into the LaserCut software, but get "wrong version" error.
 * Congratulations, this is a strange behavior in the standard procedure. You may continue.
 
-####I want to upload my geometry to the laser, but it will send an "Soft-Dog" error and fail.
+####I want to download my geometry to the laser, but it will send an "Soft-Dog" error and fail.
 * Try again. Just try again until it works. We don't know the reason for this behavior.
 
 ####I uploaded my file to the laser, but when i hit "Test", the machine returns a "soft-dog" and will not move.

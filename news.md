@@ -1,4 +1,8 @@
 #News and Announcements
+
+**17. Nov 2015**
+* KURZPROJEKT week!! Lasers and Printers can suddenly be completely blocked :-)
+
 **10. Nov. 2015**
 * The new Ultimaker2 FDM printer has just arrived! Melt plastics like a BOSS!
 

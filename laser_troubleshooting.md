@@ -2,7 +2,11 @@
 
 ####I try to import my Illustrator file into the LaserCut software, but nothing happens.
 * Save your file as Illustrator 8.0 and come back.
-* You are using a mac and yourLaserData.ai looks like **._yourLaserData.ai**? This is not your file. Like many others before you, **you copied useless crap** to your usb stick. Read about [._Files](http://apple.stackexchange.com/questions/14980/why-are-dot-underscore-files-created-and-how-can-i-avoid-them)
+
+####I try to import my Illustrator file into the LaserCut software, but get 'invalid file' error.
+* You are using a mac and when you look closely, yourLaserData.ai looks like **._**yourLaserData.ai? This is not your file. Like many others before you, **you copied useless crap** to your usb stick. Read about [._Files]
+
+(http://apple.stackexchange.com/questions/14980/why-are-dot-underscore-files-created-and-how-can-i-avoid-them)
 
 
 ####I try to import my _Illustrator 8.0_ file into the LaserCut software, but get "wrong version" error.

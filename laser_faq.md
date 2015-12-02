@@ -13,7 +13,7 @@
 * Your material and some 2D Geometry in a digital format. We can't laser your ideas directly out of your brain. This is what CAD is for. Most people use Illustrator v8 format for laser data creation and transfer. You should, too.
 
 ####How do I sign in for my first lasercutting job?
-* You take a deep breath, double-check your geometry and put it in a mail. Add your adress and an emergency phone number and send it with best regards to _prototyping (at) muthesius.de_. We will send you an appointment offer.
+* You take a deep breath, double-check your geometry and put it in a mail. Add your adress and an emergency phone number and send it with best regards to **prototyping (at) muthesius.de**. We will send you an appointment offer. If you send your request to any other email adress, there's a chance that we just don't read it.
 
 ####What is laser engraving?
 * The process of scanning the inside areas of vector shapes or scanning an entire pixel image. So, if you want to burn the material inside a shape rather than just cut along its contour, engraving is your option.

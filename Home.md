@@ -2,8 +2,6 @@
 
 This wiki serves as an internal knowledge base and technical documentation. It is written in English, but maybe there will be parts in German as well. Feel free to [contact us](mailto:prototyping@muthesius.de).
 
-There are several sections on different Topics:
-
 ####Must Read!
 * [News](news)
 * [Laser Availability](https://calendar.google.com/calendar/embed?src=fojor1kc0q72g4m7cm8pog9fso@group.calendar.google.com&ctz=Europe/Berlin "Laser: Free Job Slots")  

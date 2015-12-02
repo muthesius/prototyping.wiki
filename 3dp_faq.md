@@ -9,7 +9,7 @@
 * Geometry in a digital format. We can't print your ideas directly out of your brain. This is what CAD is for. Most people transfer their data in a format called .STL
 
 ####How do I sign in for my first 3D print job?
-* Take a deep breath, double-check your geometry and put it in a mail. Add your adress and an emergency phone number and send it with best regards to _prototyping (at) muthesius.de_. We will send you a cost preview.
+* Take a deep breath, double-check your geometry and put it in a mail. Add your adress and an emergency phone number and send it with best regards to **prototyping (at) muthesius.de**. We will send you a cost preview. If you send your request to any other email adress, there's a chance that we just don't read it.
 
 ####What size can my 3D print have?
 * Depends on the printer, but the longest side of your part should be smaller than 300mm. See [printers](3dprint)

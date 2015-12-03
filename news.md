@@ -1,5 +1,8 @@
 #News and Announcements
 
+**1. Dez 2015**
+* New tables and seats have arrived!
+
 **17. Nov 2015**
 * KURZPROJEKT week!! Lasers and Printers can suddenly be completely blocked :-)
 

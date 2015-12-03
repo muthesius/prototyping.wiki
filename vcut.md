@@ -1,7 +1,7 @@
 #Vinyl Cutter
 ####Our prototyping lab runs the following vinyl cutters:
 
-* [Roland SV-15](Roland Vinyl Cutter "Roland Vinyl Cutter")
+* [Roland Stika SV-15](vc_stika "Roland Stika Vinyl Cutter")
 
 ####You might also be interested in
 

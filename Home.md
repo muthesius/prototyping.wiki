@@ -28,4 +28,4 @@ This wiki serves as an internal knowledge base and technical documentation. It i
 
 ####Projects
 * [Building a 3D ceramic printer](pr_3dceramic)
-* [Laser Grayscale Engraving](laser_grayengrave)
+* [Laser Grayscale EngraVVVVing](laser_grayengrave)

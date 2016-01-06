@@ -1,1 +1,1 @@
-**To be discussed here: https://github.com/muthesius/prototyping/issues/5 **
+**To be discussed here: https://github.com/muthesius/prototyping/pull/7**

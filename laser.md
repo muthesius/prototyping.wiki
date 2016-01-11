@@ -8,7 +8,7 @@
 
 * [FAQ](laser_faq "Laser: Frequently Asked Questions")
 
-* [Laser Availability*](https://calendar.google.com/calendar/embed?src=fojor1kc0q72g4m7cm8pog9fso@group.calendar.google.com&ctz=Europe/Berlin "Laser: Free Job Slots")  
+* [Laser Timetable*](https://calendar.google.com/calendar/embed?src=fojor1kc0q72g4m7cm8pog9fso@group.calendar.google.com&ctz=Europe/Berlin "Laser: Free Job Slots")  
 
 * [Materials](laser_mats "Laser: Available Materials")
 

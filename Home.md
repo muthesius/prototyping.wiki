@@ -4,7 +4,7 @@ This wiki serves as an internal knowledge base and technical documentation. It i
 
 ####Must Read!
 * [News](news)
-* [Laser Availability](https://calendar.google.com/calendar/embed?src=fojor1kc0q72g4m7cm8pog9fso@group.calendar.google.com&ctz=Europe/Berlin "Laser: Free Job Slots")  
+* [Laser Timetable](https://calendar.google.com/calendar/embed?src=fojor1kc0q72g4m7cm8pog9fso@group.calendar.google.com&ctz=Europe/Berlin "Laser: Free Job Slots")  
 * [Opening Times](open)
 * [FAQs](faqs)
 

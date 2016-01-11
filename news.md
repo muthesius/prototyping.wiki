@@ -3,7 +3,7 @@
 **11. Jan 2016**
 * All parts for the ceramic printer have arrived! Assembly from Thursday-Friday!
 * The Ultimaker2 will now be operated by the 3rd semester ID - Ask them!
-* Jens and I did the annual laser maintenance. Annoying and disgusting, but totally worth it. At end of last semester, the Laser ran only at 40% of it's original efficiency...
+* Jens and I did the annual laser maintenance. Annoying and disgusting, but totally worth it. Last semester, the Laser ran only at 40% of it's original efficiency... Now we're back to full speed!
 
 **1. Dez 2015**
 * New tables and seats have arrived!

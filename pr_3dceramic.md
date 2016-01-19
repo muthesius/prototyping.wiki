@@ -2,7 +2,7 @@
 _The 2nd semester of industrial design will build a 3d printer that can print ceramic objects._  
 _Curated by Babette Wiezorek, developer of the ceramic printing method and Prof. Dr. Bettina Möllring._
 
-![delta1](http://imgur.com/LeBBklV)
+![delta1](http://i.imgur.com/LeBBklV.jpg)
 
 ***
 [back to start](home)

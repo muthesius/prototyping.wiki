@@ -9,7 +9,7 @@ Please make an appointment or find me in my office.
 | -------  | --------- | -------- |
 | 10 - 14h | 10 - 14h  | 13 - 16h |
 
-Schedule is _NOT_ constant but varies depending on how busy the lab is (increasing business towards end of semester). It's just a rule of thumb. 
+Schedule varies depending on how busy the lab is (increasing business towards end of semester). It's just a rule of thumb. 
 
 _Attention: Lab is only open during semester!! No lasercutting in the holidays. Keep that in mind when you're planning your deadlines and production methods._
 

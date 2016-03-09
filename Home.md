@@ -2,7 +2,7 @@
 
 This wiki serves as an internal knowledge base and technical documentation. It is written in English, but maybe there will be parts in German as well. Feel free to [contact us](mailto:prototyping@muthesius.de).
 ***
-_NEWSFLASH: No lasercutting during holidays. Do not bother Lars with your project during holidays._
+_NEWSFLASH: No lasercutting, no 3D printing, no Lars during holidays._
 ***
 ####Must Read!
 * [News](news)

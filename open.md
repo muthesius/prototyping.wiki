@@ -4,7 +4,7 @@ _We are usually somewhere around the prototyping lab at these times_
 #### Jens (Admin, Programming, Laser)
 Please make an appointment or find me in my office.
 
-#### Lars (3D printing, CAD, Laser)
+#### Lars (3D printing, Laser, CAD, modeling advisor)
 | Tuesday  | Wednesday | Thursday |
 | -------  | --------- | -------- |
 | 10 - 14h | 10 - 14h  | 13 - 16h |

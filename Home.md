@@ -19,6 +19,7 @@ _NEWSFLASH: No lasercutting, no 3D printing, no Lars during holidays._
 ####Hardware
 * [Arduino Uno](arduino)
 * [Raspberry Pi](raspi)
+* [Adafruit Feather Huzzah](feather)
 
 ####Software
 * [Vector Graphics](s_vector)

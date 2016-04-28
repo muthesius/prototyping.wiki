@@ -7,6 +7,10 @@ Important Links to get the Feather Board with the ESP8266 running with Blynk:
 _Make sure you use the Arduino IDE version 1.6.5!_
 
 
+After installing the board spec for the ESP8266 select the target board as follows:
+
+
+
 
 ## Code for basic Blynk functionality
 

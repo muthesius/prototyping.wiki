@@ -9,7 +9,7 @@ _Make sure you use the Arduino IDE version 1.6.5!_
 
 After installing the board spec for the ESP8266 select the target board as follows:
 
-
+![](https://raw.githubusercontent.com/muthesius/prototyping/d5e314789ebde1c1a6def22d0bb5bb2360213235/Bildschirmfoto%202016-04-28%20um%2016.45.17.png)
 
 
 ## Code for basic Blynk functionality

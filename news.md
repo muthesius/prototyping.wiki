@@ -1,5 +1,8 @@
 #News and Announcements
 
+**10. Mai 2016**
+* Solidoodle has been upgraded with hardened steel nozzle: Carbon fibre or copper filled plastics are now available!
+
 **11. Jan 2016**
 * All parts for the ceramic printer have arrived! Assembly from Thursday-Friday!
 * The Ultimaker2 will now be operated by the 3rd semester ID - Ask them!

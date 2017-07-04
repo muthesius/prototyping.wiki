@@ -1,3 +1,9 @@
+> We have moved!!!! Now with a discourse forum 🎉 Find us here now: https://prototyping.muid.sh
+
+
+***
+
+
 ##Welcome to the prototyping wiki!
 
 This wiki serves as an internal knowledge base and technical documentation. It is written in English, but maybe there will be parts in German as well. Feel free to [contact us](mailto:prototyping@muthesius.de).
